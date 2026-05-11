@@ -1,0 +1,15 @@
+{
+  "name": "dazzle",
+  "version": "1.0.0",
+  "description": "Evidencia GA10-220501097-AA3-EV01",
+  "license": "ISC",
+  "author": "Sebastian Gonzalez Rodriguez",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
